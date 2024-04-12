@@ -1,0 +1,64 @@
+.sidenav {
+    height: 100%;
+    width: 217px;
+    position: fixed;
+    z-index: 1;
+    top: 0;
+    right: 0;
+    background-color: #fff;
+    overflow-x: hidden;
+    padding-top: 9px;
+    margin-top: 83px;
+    transition: 0.5s;
+    border: 1px solid#191818;
+}
+
+/* Style the sidenav links and the dropdown button */
+.sidenav a{
+  display: block;
+    padding: 6px;
+    text-decoration: none;
+    font-size: x-large;
+    background-color: black;
+    color: white;
+    border-radius: 20px;
+    margin: 4px;
+    text-align: center;
+
+  
+}
+
+/* On mouse-over */
+.sidenav a:hover {
+    font-size: 27px;
+	
+  color:#666;
+}       
+
+.h .sidenav{ width: 0;}
+.h .sidenav .closebtn {
+  position: absolute;
+  top: 0;
+  right: 50px;
+  font-size: 36px;
+  margin-right:100px;
+  float:left;
+  direction: rtl;
+}
+.clos{
+	width:150px;
+	
+	border-radius:10px 10px 10px;
+	text-align:center;
+	background-color:#696a6e;
+	color:#000;
+	    border: 2px solid#1709f7;}
+	
+	
+	
+	
+	
+	
+	
+	
+	

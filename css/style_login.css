@@ -1,0 +1,75 @@
+
+
+body{
+    background-color: #d8d8d8;
+}
+.log{
+	text-align:center;
+	font-weight:bolder}
+.erorr{
+    color:chocolate;
+}
+.form-top {
+    overflow: hidden;
+    padding: 0 25px 15px 25px;
+    
+    background: rgba(124, 126, 125, 0.79);
+    -moz-border-radius: 4px 4px 0 0;
+    -webkit-border-radius: 4px 4px 0 0;
+    border-radius: 8px 8px 0 0;
+    text-align: center;
+   
+}
+
+
+.form-bottom {
+    padding: 25px 25px 30px 25px;
+   
+    background: rgba(181, 192, 199, 0.82);;
+    -moz-border-radius: 0 0 4px 4px;
+    -webkit-border-radius: 0 0 4px 4px;
+    border-radius: 0 0 4px 4px;
+  
+   
+}
+button.btn {
+    height: 50px;
+    margin: 0;
+    padding: 0 20px;
+    vertical-align: middle;
+    background: #307ec1;
+    border: 0;
+    font-family: 'Roboto', sans-serif;
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 50px;
+    color: #fff;
+    -moz-border-radius: 8px;
+    -webkit-border-radius: 8px;
+    border-radius: 8px;
+    text-shadow: none;
+    transition: all .3s;
+    margin-top: 20px
+
+}
+input[type="text"], input[type="password"], textarea, textarea.form-control {
+    height: 50px;
+
+    padding: 0 20px;
+    vertical-align: middle;
+    background: #fff;
+    border: 2px solid #fff;
+    font-family: 'Roboto', sans-serif;
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 50px;
+    color: #888;
+    transition: all .3s;
+}
+.form-bottom form button.btn {
+    width: 100%;
+}
+.newsimg{display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 50%;}  

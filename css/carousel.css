@@ -1,0 +1,118 @@
+
+.navbar-default {
+	background-color:#FFF;
+    
+
+    border-color:#666;
+	  
+    
+}
+.container-fluid>.navbar-collapse, .container-fluid>.navbar-header, .container>.navbar-collapse, .container>.navbar-header {
+    margin-right: 0;
+    margin-left: 0;
+    padding-top: 9px;
+ 
+ 
+   
+     font-family: inherit; 
+  font-weight: 0; 
+     line-height: 1.1; 
+    color: inherit;
+}
+.navbar-default .navbar-nav>li>a{
+    
+    color:#000;
+	font-size: 21px;
+	 font-weight: bold;
+}
+.navbar-default .navbar-nav>li>a{
+    
+    color:#000;
+	font-size: 21px;
+	 font-weight: bold;
+	  padding-bottom:32px;
+	  padding-top:25px
+}
+ @media screen and (max-width: 991px) {
+  
+  .navbar-default .navbar-nav>li>a{ 
+    color:#000;
+	margin-right:1px;
+	font-size: 21px;
+	 font-weight: bold;
+	  padding-bottom:32px;
+	  padding-top:25px;
+	      margin-right: -17px;
+
+	  }
+}
+@media screen and (max-width: 991px) {
+  
+  .navbar-default .navbar-nav>li>a:hover{ 
+    color:#000;
+	margin-right:1px;
+	font-size: 21px;
+	 font-weight: bold;
+	  padding-bottom:32px;
+	  padding-top:25px;
+	      margin-right: -17px;
+
+	  }
+}
+@media screen and (max-width: 766px) {
+  
+  .navbar-default .navbar-nav>li>a{ 
+    color:#000;
+	margin-right:1px;
+	font-size: 21px;
+	 font-weight: bold;
+	  padding-bottom:32px;
+	  padding-top:25px;
+	      margin-right: 10px;
+
+	  }
+}
+
+@media screen and (max-width: 766px) {
+  
+  .navbar-default .navbar-nav>li>a:hover{ 
+    color:#000;
+	margin-right:1px;
+	font-size: 21px;
+	 font-weight: bold;
+	  padding-bottom:32px;
+	  padding-top:25px;
+	      margin-right: 10px;
+
+	  }
+}
+.navbar-default .navbar-nav>li>a:hover{
+     
+    color:#0FF;
+	
+	font-size: 25px;
+	 font-weight: bold;
+
+}
+
+.carousel-control.right{
+      
+    background-image:linear-gradient(to right,rgba(0,0,0,.0001) 0,rgba(0, 532, 255, .5) 100%)
+
+}
+.carousel-control.left{
+      
+       background-image: linear-gradient(to right,rgba(3, 248, 255, 0.5) 0,rgba(0,0,0,.0001) 100%);
+
+
+}
+
+
+.carousel-inner > .item > img{
+    
+    height: 500px;
+    width: 100%;
+}
+.carousel{
+    margin-top: 100px;
+}

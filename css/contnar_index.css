@@ -1,0 +1,93 @@
+body{
+    background-color: #d8d8d8;
+}
+
+.ah .container
+{
+    
+  background-color: #286864;
+    color: #fdfdfd;
+    border-radius: 12px;
+      font-size: 45px;
+     text-align: center;
+}
+hr {
+  border-bottom: 5px solid #4e5b87;
+}
+
+.s .container{
+    background-color: #ebebeb;
+    
+}
+
+.sa{
+    margin-top: 50px;
+    margin-bottom: 20px;
+    background-color: #f1f0e5;
+    height:auto;
+    border-radius:12px ;
+    
+    text-align: center;
+}
+.Ab{
+    background-color:#23c0cc;
+    height: 100px;
+    border-radius:12px 12px 0px 0px  ; 
+    text-align: center;
+}
+
+.Ab .glyphicon{
+    top:12px;
+    color: white;
+}
+.Ab .glyphicon-menu-hamburger:before{
+    font-size: 70px;
+    
+}
+.Ab .glyphicon-thumbs-up:before{
+    font-size: 70px;
+    
+}
+.Ab .glyphicon-book:before{
+   font-size: 70px; 
+    
+}
+.Ab .glyphicon-education:before{
+  font-size: 70px;
+ 
+}
+.sa h3{
+    font-size: 30px;
+    margin-top: 20px;
+    text-align: center;
+}
+.sa p{
+    font-size: 22px;
+    text-align: center;
+    margin: 6px 40px 10px;
+    color:dimgray;
+}
+.sa .btn{
+  
+    font-size: 16px;
+    border: 1px solid #eee;  
+    border-radius: 15px;
+    border-color:#23c0cc;
+    margin-bottom: 10px
+}
+.sa .btn-primary{
+    background-color: #23c0cc;
+    color: white;
+    border-color:white;
+}
+.sa .btn-primary:hover{
+    background-color: #23c0cc;
+    color:black;
+    border-color:white;
+}
+
+
+.newsimg{display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 50%;}  

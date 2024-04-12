@@ -1,0 +1,113 @@
+
+body{
+    background-color: #d8d8d8;
+}
+
+
+h1{
+    font-size: 40px;
+    margin-right: 20px;
+    color:#23c0cc; 
+}
+h1:hover{
+    color:#404646;
+}
+.label-default{
+    background-color:#23c0cc;
+    margin-right: 20px;
+    text-align: center;
+}
+.label {
+    width: 165px;
+    height: 25px;
+    display:block;
+    color:#404646;    
+    padding:0.2em 0.6em 1.3em;
+    border-radius: 8px;
+    text-align: center;
+}
+p{
+    margin: 0 20px 15px;
+    font-size: large;
+    color: dimgray;
+}
+h6{
+    margin-right: 21px;
+    font-size: 17px;
+    color:#404646;
+}
+.mu{
+    margin-top: 150px;
+	margin-bottom:100px;
+	background-color:#fbfafa;
+	
+}
+
+	
+
+#columns {
+    width: 970px;
+    margin: 0 auto;
+    padding: 0;
+}
+
+#centercol {
+    float: right;
+    width:800px;
+    padding: 0;
+}
+
+.box {
+    padding: 20px 0 30px 0;
+    margin: 0;
+    background: #fff;
+}
+
+
+.post-title h2 {
+    margin: 0;
+    padding: 0;
+    font: normal 28px/1.8em Arial, Arial, Helvetica, sans-serif;
+    color: #03bc1d;
+}
+
+.post-title h2 a {
+    display: inline;
+    padding: 0;
+    margin: 0;
+    color: #03bc1d;
+    text-decoration: none;
+}
+
+
+  text-decoration: underline;
+}
+
+.post-commets {
+    float: right;
+}
+
+
+
+.message .notice {
+    color: #a4a4a4;
+    float: right;
+    font-style: italic;
+    padding: 10px 0 0;
+}
+
+.pic img {
+    display: block;
+    margin: 0 15px 8px 0;
+    padding: 0;
+    float: left;
+}
+
+
+
+
+
+
+
+
+

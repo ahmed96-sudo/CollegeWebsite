@@ -1,0 +1,38 @@
+.navbar-default {
+	background-color: #3175c3de;}
+
+
+.navbar-default {
+    background-color: #313178e6;
+    
+    border-color: #e7e7e7;
+
+    
+    border-color: #fbfbfb;
+    
+}
+.container-fluid>.navbar-collapse, .container-fluid>.navbar-header, .container>.navbar-collapse, .container>.navbar-header {
+    margin-right: 0;
+    margin-left: 0;
+    padding-top: 9px;
+ 
+   padding-bottom: 10px;
+   
+     font-family: inherit; 
+  font-weight: 0; 
+     line-height: 1.1; 
+    color: inherit;
+}
+.navbar-default .navbar-nav>li>a{
+    font-weight: 600;
+    color: #ffffff;
+}
+.navbar-default .navbar-nav>.active>a, .navbar-default .navbar-nav>.active>a:focus, .navbar-default .navbar-nav>.active>a:hover{
+        color: #5054e0;
+    background-color: #30e5ff;
+}
+.navbar-default .navbar-nav>.open>a, .navbar-default .navbar-nav>.open>a:focus, .navbar-default .navbar-nav>.open>a:hover {
+    color: #5054e0;
+    background-color: #05e3f7;
+    
+}
